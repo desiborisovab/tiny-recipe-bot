@@ -1,4 +1,4 @@
-# Tiny RecipeGPT
+# Tiny Recipe Bot
 
 A small decoder-only Transformer trained from scratch on recipe data to generate recipe titles and cooking instructions from ingredient prompts.
 
